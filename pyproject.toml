@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nepali-nlp-bench"
+version = "0.1.0"
+description = "Reproducible evaluation metrics and benchmarks for Nepali NLP"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "ZERO AI Lab" }]
+license = { file = "LICENSE" }
+keywords = [
+    "nepali",
+    "nlp",
+    "benchmark",
+    "cer",
+    "wer",
+    "evaluation"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+nepali-nlp-bench = "nepali_nlp_bench.cli:main"
