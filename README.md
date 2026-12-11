@@ -1,4 +1,19 @@
-# Nepali NLP Bench 🇳🇵
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="320"/>
+
+  <h1>Nepali NLP Bench</h1>
+  <p><strong>Reproducible evaluation tools for Nepali natural language processing.</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-AI%20Evaluation-334155?style=for-the-badge" alt="AI Evaluation"/>
+    <img src="https://img.shields.io/badge/status-early%20development-64748B?style=for-the-badge" alt="early development"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/nepali-nlp-bench">Repository</a></p>
+
+</div>
+
+---
 
 Reproducible evaluation tools for Nepali natural language processing.
 
