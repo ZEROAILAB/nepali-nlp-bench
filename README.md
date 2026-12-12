@@ -131,6 +131,8 @@ and train/development/test split.
 Do not publish private conversations, personal information or
 voice recordings without appropriate rights and informed consent.
 
+See [metric methods and interpretation](docs/metric-methods.md) for the recurrence, complexity, corpus aggregation, and comparison checklist.
+
 ## Roadmap
 
 - [x] CER, WER and exact match
